@@ -1,0 +1,1 @@
+window.DATA["g_n_a_0"]={"run":"2027-01-02T06:00:00Z","v0":0,"vs":0.5,"z":"H4sIAF/tOGsC/+3cwRZDMBAF0Iz//+ZOq2iJWvRUTzXu3XBCbJ6RsaCUXUSJu+dIZs52x/3xhIhumDSM3w5fxvkxn5+za3BIWd6IKfrzp3mrK0m7UX3sucp8kffHycfmfcUvHguL5/26snerdHnDUYr++yt4qP/WewXL+YnijkXuj+qOrNoEN0IbeXdVmcdGXyjvJt8Hpk1kFbO8Gw1euwYAAAAAAAAAAAAAAMALPiA9J3kDQHs66/xJ+7r6/5CA9ziggYr3v2cAAPh3VyBuR0JgZgAA"};
